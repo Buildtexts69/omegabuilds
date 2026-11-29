@@ -1,0 +1,142 @@
+{
+    "schema":  1,
+    "flavors":  {
+                    "redlight":  {
+                                     "name":  "Red Light",
+                                     "mode":  "debrid",
+                                     "always_labels":  [
+                                                           "Flavors",
+                                                           "Search",
+                                                           "Movies",
+                                                           "TV Shows",
+                                                           "Movie Genres",
+                                                           "TV Genres",
+                                                           "Networks",
+                                                           "Hot Lists",
+                                                           "Addons",
+                                                           "RedFlix",
+                                                           "1036",
+                                                           "Kodi",
+                                                           "Exit"
+                                                       ],
+                                     "version":  "2026-11-29",
+                                     "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/redlight-2026-11-29.zip",
+                                     "sha256":  "310256d1c2cd6e4e22b83511020c7405d7d089e3c32871e72fd9d6bff83dff63",
+                                     "addon":  "plugin.video.redlight",
+                                     "icon":  "special://home/addons/resource.images.skinicons.wide/resources/icons/fenlight.png"
+                                 },
+                    "seren":  {
+                                  "name":  "Seren",
+                                  "mode":  "debrid",
+                                  "always_labels":  [
+                                                        "Flavors",
+                                                        "Search",
+                                                        "Movies",
+                                                        "TV Shows",
+                                                        "Movie Genres",
+                                                        "TV Genres",
+                                                        "Movie Providers",
+                                                        "TV Providers",
+                                                        "Hot Lists",
+                                                        "Addons",
+                                                        "SerenFlix",
+                                                        "1036",
+                                                        "Exit"
+                                                    ],
+                                  "version":  "2026-11-29",
+                                  "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/seren-2026-11-29.zip",
+                                  "sha256":  "f827a2a307d02c98d74d1fbec137653e79795ce477de8655f202f6f039daeb84",
+                                  "icon":  "special://home/addons/resource.images.skinicons.wide/resources/seren.png"
+                              },
+                    "tmdbhelper":  {
+                                       "name":  "The Movie Database Helper",
+                                       "mode":  "debrid",
+                                       "always_labels":  [
+                                                             "Flavors",
+                                                             "Search",
+                                                             "Movies",
+                                                             "TV Shows",
+                                                             "Movie Genres",
+                                                             "TV Genres",
+                                                             "Movie Providers",
+                                                             "TV Providers",
+                                                             "Hot Lists",
+                                                             "Addons",
+                                                             "DiggzFlix",
+                                                             "1036",
+                                                             "10004",
+                                                             "Exit"
+                                                         ],
+                                       "version":  "2026-11-29",
+                                       "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/tmdbhelper-2026-11-29.zip",
+                                       "sha256":  "de1a308e20e167a672cd9b4c2c1f25edc1f8a77b77950d10060bbe3c536b3bd4",
+                                       "addon":  "plugin.video.themoviedb.helper",
+                                       "icon":  "special://home/addons/resource.images.skinicons.wide/resources/icons/tmdbh.png"
+                                   },
+                    "umbrella":  {
+                                     "name":  "Umbrella",
+                                     "mode":  "debrid",
+                                     "always_labels":  [
+                                                           "Flavors",
+                                                           "Search",
+                                                           "Movies",
+                                                           "TV Shows",
+                                                           "Movie Genres",
+                                                           "TV Genres",
+                                                           "Networks",
+                                                           "Hot Lists",
+                                                           "Addons",
+                                                           "UmbFlix",
+                                                           "1036",
+                                                           "Kodi",
+                                                           "Exit"
+                                                       ],
+                                     "version":  "2026-11-29",
+                                     "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/umbrella-2026-11-29.zip",
+                                     "sha256":  "706373da738a3336caf270dced5da3421ffe41c85f8bf87202842dbd3373023f",
+                                     "addon":  "plugin.video.umbrella",
+                                     "icon":  "special://home/addons/resource.images.skinicons.wide/resources/umbrella.png"
+                                 },
+                    "xenonfree":  {
+                                      "name":  "DiggzFlix Free",
+                                      "mode":  "free",
+                                      "always_labels":  [
+                                                            "Flvors",
+                                                            "Search",
+                                                            "Movies",
+                                                            "TV Shows",
+                                                            "1036",
+                                                            "10004",
+                                                            "Exit"
+                                                        ],
+                                      "version":  "2026-11-29",
+                                      "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/xenonfree-2026-11-29.zip",
+                                      "sha256":  "7c022522f8e7898231c6540d09a74c28c15aff0d8366b8af95ab59d1665801e0",
+                                      "icon":  "special://home/addons/resource.images.skinicons.wide/resources/free.png"
+                                  },
+                    "diggzflixfree":  {
+                                          "name":  "DiggzFlix Free",
+                                          "mode":  "free",
+                                          "always_labels":  [
+                                                                "Flavors",
+                                                                "Search",
+                                                                "Movies",
+                                                                "TV Shows",
+                                                                "Movie Genres",
+                                                                "TV Genres",
+                                                                "Movie Providers",
+                                                                "TV Providers",
+                                                                "Hot Lists",
+                                                                "Addons",
+                                                                "DiggzFlix",
+                                                                "1036",
+                                                                "10004",
+                                                                "Exit"
+                                                            ],
+                                          "version":  "2026-11-29",
+                                          "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/diggzflixfree-2026-11-29.zip",
+                                          "sha256":  "197317325bac8a159079a478422a9e1c63c4f8fc019ee6f1aa95d8a66ba75e76",
+                                          "icon":  "special://home/addons/resource.images.skinicons.wide/resources/free.png"
+                                      }
+                }
+}
