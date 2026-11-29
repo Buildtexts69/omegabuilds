@@ -5,7 +5,7 @@
                                      "name":  "Red Light",
                                      "mode":  "debrid",
                                      "always_labels":  [
-                                                           "Flvors",
+                                                           "Flavors",
                                                            "Search",
                                                            "Movies",
                                                            "TV Shows",
@@ -23,7 +23,7 @@
                                   "name":  "Seren",
                                   "mode":  "debrid",
                                   "always_labels":  [
-                                                        "Flvors",
+                                                        "Flavors",
                                                         "Search",
                                                         "Movies",
                                                         "TV Shows",
@@ -40,7 +40,7 @@
                                        "name":  "The Movie Database Helper",
                                        "mode":  "debrid",
                                        "always_labels":  [
-                                                             "Flvors",
+                                                             "Flavors",
                                                              "Search",
                                                              "Movies",
                                                              "TV Shows",
@@ -58,7 +58,7 @@
                                      "name":  "Umbrella",
                                      "mode":  "debrid",
                                      "always_labels":  [
-                                                           "Flvors",
+                                                           "Flavors",
                                                            "Search",
                                                            "Movies",
                                                            "TV Shows",
@@ -88,6 +88,23 @@
                                       "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/xenonfree-2026-11-29.zip",
                                       "sha256":  "7c022522f8e7898231c6540d09a74c28c15aff0d8366b8af95ab59d1665801e0",
                                       "icon":  "special://home/addons/resource.images.skinicons.wide/resources/free.png"
-                                  }
+                                  },
+                    "diggzflixfree":  {
+                                          "name":  "DiggzFlix Free",
+                                          "mode":  "free",
+                                          "always_labels":  [
+                                                                "Flavors",
+                                                                "Search",
+                                                                "Movies",
+                                                                "TV Shows",
+                                                                "1036",
+                                                                "10004",
+                                                                "Exit"
+                                                            ],
+                                          "version":  "2026-11-29",
+                                          "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/diggzflixfree-2026-11-29.zip",
+                                          "sha256":  "7c022522f8e7898231c6540d09a74c28c15aff0d8366b8af95ab59d1665801e0",
+                                          "icon":  "special://home/addons/resource.images.skinicons.wide/resources/free.png"
+                                      }
                 }
 }
