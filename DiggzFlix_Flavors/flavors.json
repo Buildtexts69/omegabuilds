@@ -1,0 +1,93 @@
+{
+    "schema":  1,
+    "flavors":  {
+                    "redlight":  {
+                                     "name":  "Red Light",
+                                     "mode":  "debrid",
+                                     "always_labels":  [
+                                                           "Flvors",
+                                                           "Search",
+                                                           "Movies",
+                                                           "TV Shows",
+                                                           "1036",
+                                                           "10004",
+                                                           "Exit"
+                                                       ],
+                                     "version":  "2026-11-29",
+                                     "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/redlight-2026-11-29.zip",
+                                     "sha256":  "818e4a71516428f0e5e46fa7a181e4777517b8f945bb64b43cbba99348a3d337",
+                                     "addon":  "plugin.video.redlight",
+                                     "icon":  "special://home/addons/resource.images.skinicons.wide/resources/icons/fenlight.png"
+                                 },
+                    "seren":  {
+                                  "name":  "Seren",
+                                  "mode":  "debrid",
+                                  "always_labels":  [
+                                                        "Flvors",
+                                                        "Search",
+                                                        "Movies",
+                                                        "TV Shows",
+                                                        "1036",
+                                                        "10004",
+                                                        "Exit"
+                                                    ],
+                                  "version":  "2026-11-29",
+                                  "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/seren-2026-11-29.zip",
+                                  "sha256":  "e48274924bc1715f9a8eaa8a5f0834cf65e5973140da3ec49587d40a80ed4dba",
+                                  "icon":  "special://home/addons/resource.images.skinicons.wide/resources/seren.png"
+                              },
+                    "tmdbhelper":  {
+                                       "name":  "The Movie Database Helper",
+                                       "mode":  "debrid",
+                                       "always_labels":  [
+                                                             "Flvors",
+                                                             "Search",
+                                                             "Movies",
+                                                             "TV Shows",
+                                                             "1036",
+                                                             "10004",
+                                                             "Exit"
+                                                         ],
+                                       "version":  "2026-11-29",
+                                       "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/tmdbhelper-2026-11-29.zip",
+                                       "sha256":  "7c022522f8e7898231c6540d09a74c28c15aff0d8366b8af95ab59d1665801e0",
+                                       "addon":  "plugin.video.themoviedb.helper",
+                                       "icon":  "special://home/addons/resource.images.skinicons.wide/resources/icons/tmdbh.png"
+                                   },
+                    "umbrella":  {
+                                     "name":  "Umbrella",
+                                     "mode":  "debrid",
+                                     "always_labels":  [
+                                                           "Flvors",
+                                                           "Search",
+                                                           "Movies",
+                                                           "TV Shows",
+                                                           "1036",
+                                                           "10004",
+                                                           "Exit"
+                                                       ],
+                                     "version":  "2026-11-29",
+                                     "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/umbrella-2026-11-29.zip",
+                                     "sha256":  "af0974b63261669f7693b81c5600667ab008366ffb134b7c7bf4fed314dd35ad",
+                                     "addon":  "plugin.video.umbrella",
+                                     "icon":  "special://home/addons/resource.images.skinicons.wide/resources/umbrella.png"
+                                 },
+                    "xenonfree":  {
+                                      "name":  "DiggzFlix Free",
+                                      "mode":  "free",
+                                      "always_labels":  [
+                                                            "Flvors",
+                                                            "Search",
+                                                            "Movies",
+                                                            "TV Shows",
+                                                            "1036",
+                                                            "10004",
+                                                            "Exit"
+                                                        ],
+                                      "version":  "2026-11-29",
+                                      "url":  "https://raw.githubusercontent.com/Buildtexts69/omegabuilds/main/DiggzFlix_Flavors/zips/xenonfree-2026-11-29.zip",
+                                      "sha256":  "7c022522f8e7898231c6540d09a74c28c15aff0d8366b8af95ab59d1665801e0",
+                                      "icon":  "special://home/addons/resource.images.skinicons.wide/resources/free.png"
+                                  }
+                }
+}
