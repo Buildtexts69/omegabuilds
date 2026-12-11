@@ -1,6 +1,16 @@
 <builds>
 
 <build>
+<name>DiggzFlix - No Touchscreen</name>
+<version>1.0</version>
+<kodi>K22</kodi>
+<url>https://diggz1.me/Builds/DiggzFlix_v1_12_10_8pm.zip</url>
+<icon>https://diggz1.me/Images/diggzflix.png</icon>
+<fanart>https://diggz1.me/Images/diggzflix.png</fanart>
+<description>DiggzFlix. Updated 12/10/2026</description>
+</build>
+
+<build>
 <name>Diggz Xenon</name>
 <version>5.3</version>
 <url>https://diggz1.me/Builds/Xenon_v5.3_1115_830pm.zip</url>
